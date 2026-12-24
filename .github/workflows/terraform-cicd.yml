@@ -81,7 +81,6 @@ jobs:
     runs-on: ubuntu-latest
     needs: terraform-plan
 
-    # GitHub pauses this job until the environment approval rules pass.
     environment:
       name: production
 

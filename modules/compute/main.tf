@@ -1,4 +1,3 @@
-
 resource "aws_iam_role" "ec2_role" {
   name = "${var.environment}-ec2-role"
 
@@ -9,6 +8,7 @@ resource "aws_iam_role" "ec2_role" {
       Effect = "Allow"
 
       Principal = {
+
         Service = "ec2.amazonaws.com"
       }
 
@@ -21,8 +21,6 @@ resource "aws_iam_role" "ec2_role" {
     Environment = var.environment
   }
 }
-
-
 resource "aws_iam_role_policy" "s3_read" {
   count = var.enable_s3_access ? 1 : 0
 
