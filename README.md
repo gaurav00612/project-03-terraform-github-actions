@@ -38,7 +38,7 @@ Application URL: http://13.232.210.163
 - modules/storage
 
 ### Screenshots
-See the screenshots folder.
+https://docs.google.com/document/d/1EBmWWY5_YaTL39LWMn6CwjLgDBCsAC5KrkDA7846mJE/edit?usp=sharing.
 
 ### Author
 Gaurav Negi
